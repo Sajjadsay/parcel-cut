@@ -1,0 +1,8 @@
+{
+  "name": "ParcelCut",
+  "description": "Vertical 9:16 real estate land parcel reel editor with automatic mixed-aspect-ratio framing, shot-by-shot timeline sequencing, and 1080x1920 video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
